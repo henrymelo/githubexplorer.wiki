@@ -1,6 +1,4 @@
-# O GitHubExplorer utiliza MVVM-C com princípios SOLID.
-
-## 🧱 Arquitetura
+# 🧱 Arquitetura
 
 - ✅ **MVVM-C (Model-View-ViewModel-Coordinator)**
   - O projeto separa:
@@ -10,7 +8,7 @@
     - `Coordinator`: controla fluxos de navegação entre telas, centralizando decisões de roteamento
   - Essa abordagem evita que ViewControllers fiquem inchados 
 
-## 🧩 Padrões e Boas práticas
+# 🧩 Padrões e Boas práticas
 
 - ✅ **SOLID**
   - Todos os princípios são aplicados, com destaque para:
