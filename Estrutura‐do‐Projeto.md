@@ -1,6 +1,4 @@
-# MVVM-C
-
-O GitHub Explorer utiliza MVVM-C com princípios SOLID.
+# O GitHubExplorer utiliza MVVM-C com princípios SOLID.
 
 ## 🧱 Arquitetura
 
