@@ -21,7 +21,7 @@ Esse padrão permite:
 
 ## 🔌 Injeção de Dependência
 
-ViewModels recebem serviços (como `GitHubServiceProtocol`) via **injeção de dependência**, respeitando o princípio da **inversão de dependência (D)** do SOLID.
+ViewModels recebem serviços (como `GitHubServiceProtocol`) via **injeção de protocolos**, respeitando o princípio da **inversão de dependência (D)** do SOLID.
 
 ---
 
