@@ -1,3 +1,5 @@
+# Arquitetura
+
 O GitHub Explorer adota uma abordagem arquitetural moderna e modular com foco em clareza, testabilidade e desacoplamento.
 
 ## 🧱 MVVM-C (Model-View-ViewModel-Coordinator)
