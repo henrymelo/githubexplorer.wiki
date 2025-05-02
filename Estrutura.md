@@ -6,8 +6,6 @@ O GitHub Explorer adota uma abordagem arquitetural moderna e modular com foco em
 
 O projeto implementa uma variação do MVVM conhecida como **MVVM-C**(Model-View-ViewModel-Coordinator), que adiciona um componente essencial: o `Coordinator`.
 
-### 🧩 Componentes:
-
 - **Model**: representa os dados vindos da API (`User`, `Repository`, `UserDetail`)
 - **ViewModel**: encapsula a lógica de exibição e orquestra os dados da view
 - **View (ViewController)**: cuida apenas da camada visual e recebe dados prontos do ViewModel
