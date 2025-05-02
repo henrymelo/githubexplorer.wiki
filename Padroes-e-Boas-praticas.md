@@ -20,7 +20,7 @@ Além da arquitetura MVVM-C, o projeto GitHub Explorer incorpora diversos padrõ
 
 ---
 
-## 🏗️ Factory (parcial)
+## 🏗️ Factory
 
 - ViewModels e ViewControllers são criados em coordinators ou fábricas simples
 - Ideal para expansão futura com `FactoryProtocol`
