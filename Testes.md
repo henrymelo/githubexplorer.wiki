@@ -1,15 +1,30 @@
 # Testes Automatizados
 
-O projeto possui:
+O projeto GitHub Explorer adota testes automatizados como parte essencial da qualidade e manutenção contínua.
 
-- ✅ Testes unitários (`UserListViewModel`, `UserDetailViewModel`)
-- ✅ Testes de UI com mock de rede (`UserList`, `UserDetail`, busca, erro de rede)
+## 🔍 Tipos de testes aplicados
 
-Execute os testes pelo Xcode ou via terminal:
+- ✅ **Testes Unitários**
+  - Verificam a lógica isolada de `UserListViewModel` e `UserDetailViewModel`
+  - Utilizam as bibliotecas **Quick** (DSL de testes BDD) e **Nimble** (matchers elegantes)
+  - Simulam cenários de sucesso, falha, e paginação
+
+- ✅ **Testes de Interface (UI Tests)**
+  - Verificam a interação real com a interface: carregamento de usuários, navegação, mensagens de erro
+  - Utilizam mocks de rede (`MockGitHubServiceForUITests`)
+  - Cobrem:
+    - Listagem inicial de usuários
+    - Detalhes de usuário
+    - Busca por repositórios
+    - Estado offline e tela de erro
+    - Paginação no final da lista
+
+---
+
+## 🚀 Execução
+
+Você pode rodar os testes diretamente pelo Xcode (⌘U)  
+Ou via terminal:
 
 ```bash
 xcodebuild test -scheme GitHubExplorer -destination 'platform=iOS Simulator,name=iPhone 15'
-```
-
-Relatórios são gerados no CI e podem ser integrados ao Codecov.
-
