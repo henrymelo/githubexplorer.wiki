@@ -24,6 +24,11 @@ xcodegen
 ```bash
 open GitHubExplorer.xcworkspace
 ```
+5. Opção de execução pelo script:
+
+```bash
+./setup.sh
+```
 
 ---
 
