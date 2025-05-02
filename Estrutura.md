@@ -15,7 +15,7 @@ Esse padrão permite:
 
 - Facilidade para testar as lógicas de apresentação
 - Navegação desacoplada das telas
-- Melhor reutilização e expansão futura do app
+- Reutilização e expansão futura do app
 
 ---
 
