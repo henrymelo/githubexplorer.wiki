@@ -8,7 +8,7 @@ O projeto possui:
 Execute os testes pelo Xcode ou via terminal:
 
 ```bash
-xcodebuild test -scheme GitHubExplorer -destination 'platform=iOS Simulator,name=iPhone 14'
+xcodebuild test -scheme GitHubExplorer -destination 'platform=iOS Simulator,name=iPhone 15'
 ```
 
 Relatórios são gerados no CI e podem ser integrados ao Codecov.
