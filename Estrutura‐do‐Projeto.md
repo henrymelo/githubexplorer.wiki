@@ -1,4 +1,4 @@
-# Estrutura do Projeto
+# MVVM-C
 
 O GitHub Explorer utiliza MVVM-C com princípios SOLID.
 
