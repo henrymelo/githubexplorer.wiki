@@ -27,8 +27,8 @@ open GitHubExplorer.xcworkspace
 5. Opção de execução pelo script, se necessário, habilite o script pra execução antes de executar:
 
 ```bash
-chmod 755 setup.sh
-./setup.sh
+chmod 755 Scripts/setup.sh
+./Scripts/setup.sh
 ```
 
 ---
